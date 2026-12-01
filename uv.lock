@@ -161,15 +161,15 @@ wheels = [
 
 [[package]]
 name = "autoread-dotenv"
-version = "1.0.6"
+version = "1.1.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "python-dotenv" },
     { name = "sitecustomize-entrypoints" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/52/26/6f5d3ec0f59eb24f2dad157e9c6de4be90b263600281da3a51dd82ca65f8/autoread_dotenv-1.0.6.tar.gz", hash = "sha256:3bd2a034b18f30cd1a71a5bb9feb1618f891c091b0e00907ecff14aad8a0da48", size = 9416, upload-time = "2026-08-24T11:02:20.154Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3f/0f/0333e7f7744d90e0aa3c0f3c9ca09fc219f759fe0a62a9b8ff2ec9a39c1a/autoread_dotenv-1.1.0.tar.gz", hash = "sha256:45e5079f5ab47e45e0c4f1acf3e3a3e4c9cf4eb109cab7bc6270f91b2159a2ea", size = 11791, upload-time = "2026-11-03T12:41:25.17Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/71/00/88e09a00d3362a785a4a955f99a1da7abbffa9fe7a22d5a9eea833d3e196/autoread_dotenv-1.0.6-py3-none-any.whl", hash = "sha256:0aa59b7eb329b6b97631944fbe9e224e71a8eb981f6ad59454851402778262f0", size = 9411, upload-time = "2026-08-24T11:02:19.047Z" },
+    { url = "https://files.pythonhosted.org/packages/a5/16/4ce676df6673bf6dfd86654bc9f73c57390883aeb63ff520c49a768022ae/autoread_dotenv-1.1.0-py3-none-any.whl", hash = "sha256:fb2b5ee40ba76f0bf23c82d00540d6c8b75aea302e2a253bb58e6170aafbcded", size = 11690, upload-time = "2026-11-03T12:41:23.936Z" },
 ]
 
 [[package]]
